@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+section {
+  padding: 60px 0;
+}
+
+h1,
+h2,
+h3 {
+  color: #1e3a8a;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+
+
+.home {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #2563eb, #60a5fa);
+  color: white;
+  text-align: center;
+}
+
+.home-content {
+  width: 70%;
+}
+
+.home h1 {
+  font-size: 50px;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.home p {
+  font-size: 20px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+
+
+.career {
+  padding: 60px;
+  text-align: center;
+}
+
+.career h1 {
+  margin-bottom: 40px;
+}
+
+.career-box {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stream-card {
+  width: 350px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+.stream-card:hover {
+  transform: translateY(-8px);
+}
+
+.stream-card img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.stream-card h2 {
+  margin: 20px 0;
+}
+
+.stream-card button {
+  margin-bottom: 25px;
+}
+
+
+
+.course-page {
+  padding: 60px;
+  text-align: center;
+}
+
+.course-page h1 {
+  margin-bottom: 40px;
+}
+
+.course-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+
+
+.connect-page {
+  padding: 60px;
+}
+
+.connect-page h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.connect-form {
+  width: 450px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.connect-form input,
+.connect-form select,
+.connect-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.connect-form textarea {
+  resize: none;
+}
+
+.connect-form button {
+  width: 100%;
+}
+
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .career-box,
+  .course-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-content {
+    width: 90%;
+  }
+
+  .home h1 {
+    font-size: 35px;
+  }
+
+  .home p {
+    font-size: 18px;
+  }
+
+  .stream-card,
+  .career-card,
+  .connect-form {
+    width: 90%;
+  }
+}

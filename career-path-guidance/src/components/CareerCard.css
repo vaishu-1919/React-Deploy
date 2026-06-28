@@ -1,0 +1,33 @@
+.career-card {
+  width: 320px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.career-card:hover {
+  transform: translateY(-8px);
+}
+
+.career-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.career-content {
+  padding: 20px;
+}
+
+.career-content h2 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.career-content p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
